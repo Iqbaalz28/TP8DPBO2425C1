@@ -1,0 +1,9 @@
+Options -Multiviews
+RewriteEngine On
+# Sesuaikan RewriteBase dengan folder Anda
+RewriteBase /TP8DPBO2425C1/public
+
+# Arahkan semua request yang bukan file/direktori ke index.php
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.+)$ index.php?url=$1 [L,QSA]
